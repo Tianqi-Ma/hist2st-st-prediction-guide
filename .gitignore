@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Data — never commit large datasets or raw downloads
+data/
+*.tar
+*.tar.gz
+*.mtx
+*.mtx.gz
+*.h5
+*.tif
+*.tiff
+# large images (keep small figures under figures/)
+*.svs
+*.ndpi
+*.bif
+
+# model checkpoints
+*.ckpt
+*.pth
+results/checkpoints/
+
+# notebook checkpoints
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# logs
+*.log
