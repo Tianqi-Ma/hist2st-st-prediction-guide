@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """用上采样版已训好的 ckpt 推理，补算 gene-level R（dim=0），输出三 level 对照。
-   只推理、不训练。对应 fullres 版的 compute_gene_level.py。"""
+   只推理、不训练。（fullres 版不公开，见 docs/04 说明。）"""
 import sys, numpy as np, pandas as pd
 from pathlib import Path
 sys.argv = ['x']

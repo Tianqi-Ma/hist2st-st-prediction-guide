@@ -35,3 +35,9 @@ results/checkpoints/
 
 # logs
 *.log
+
+# 非公开数据（作者私下提供的 full-resolution 原图）及其派生结果
+results/gc_fullres_*.csv
+results/ec002_*
+scripts/run_gse251950_fullres.py
+scripts/compute_gene_level.py

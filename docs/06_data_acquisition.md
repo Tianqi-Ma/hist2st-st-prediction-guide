@@ -48,9 +48,9 @@ tar -xf GSE251950_RAW.tar -C data/GSE251950_RAW/
 文件：`matrix.mtx.gz + barcodes + features` 三件套、`tissue_positions_list.csv`（**无 header**）、
 `tissue_hires_image.png`、`scalefactors_json.json`。⚠️ 无 fullres TIFF，需用 hires PNG 上采样。
 
-> 注：GSE251950 GEO 上只有 hires PNG。如需 full-resolution `.tif`，原作者（Kim, The Catholic
-> University of Korea）在收到合理请求后通常会提供——本仓库的实验用的是 GEO 上的 hires 版本，
-> 以保证任何人都能完全复现。
+> 注：GSE251950 GEO 上只有 hires PNG，没有 full-resolution `.tif`。
+> 本仓库的全部实验都用 GEO 上的 hires 版本，以保证任何人都能完全复现；
+> 不使用、也不发布任何基于非公开数据的结果。
 
 ## 5. 转换成 Hist2ST 格式
 
